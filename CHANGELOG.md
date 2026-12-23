@@ -1,4 +1,4 @@
-## 1.3.0
+## 2.0.0
 ### Breaking
 * Android builds need Android Gradle plugin 9 or higher, the plugin uses its built-in Kotlin support
 * Min iOS version 13.0
