@@ -1,3 +1,14 @@
+## 1.3.0
+### Breaking
+* Android builds need Android Gradle plugin 9 or higher, the plugin uses its built-in Kotlin support
+* Min iOS version 13.0
+
+### Added
+* Swift Package Manager support for iOS
+
+### Updated
+* flutter_key_value_file_storage to the published 0.2.0
+
 ## 1.2.1
 ### Fixed
 * iOS crash when decrypting a value that is shorter than the authentication tag, e.g. a file that was truncated while being written
